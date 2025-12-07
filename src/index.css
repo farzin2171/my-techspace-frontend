@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+pre[class*="language-"] {
+  background-color: #282c34; /* Dark background */
+  color: #abb2bf; /* Light text color */
+  padding: 1.5em;
+  border-radius: 8px;
+  overflow-x: auto;
+  font-family: 'Consolas', 'Monaco', monospace; /* Monospace font */
+}

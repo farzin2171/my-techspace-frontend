@@ -1,0 +1,75 @@
+/* --- Global Layout/Body --- */
+.blog-post-container {
+  max-width: 800px; /* Limits the text width for readability */
+  margin: 0 auto;
+  padding: 20px;
+  font-family: 'Georgia', serif; /* Use a readable font */
+  line-height: 1.7; /* Crucial for long text readability */
+  color: #333; /* Dark gray text */
+}
+
+/* --- Headings --- */
+.content-body h1 {
+  font-size: 3rem;
+  color: #1a1a1a;
+  margin-bottom: 0.5em;
+}
+
+.content-body h2 {
+  font-size: 2rem;
+  color: #333;
+  border-bottom: 2px solid #eee; /* Subtle separator */
+  padding-bottom: 0.3em;
+  margin-top: 1.5em;
+}
+
+.content-body h3 {
+  font-size: 1.5rem;
+  color: #555;
+  margin-top: 1em;
+}
+
+/* --- Code Block Styling (PRE/Code) --- */
+.content-body pre {
+  /* The Container for the code block */
+  background-color: #282c34; /* Dark background (monokai/dracula inspired) */
+  color: #abb2bf; /* Light text color */
+  padding: 1.5em;
+  border-radius: 8px;
+  overflow-x: auto;
+  margin: 2em 0;
+  font-family: 'Consolas', 'Monaco', monospace; /* Monospace font */
+}
+
+.content-body pre code {
+  /* Ensure code inside the pre inherits the text color */
+  color: inherit; 
+}
+
+/* --- Inline Code Styling (CODE) --- */
+.content-body p code,
+.content-body li code {
+  background-color: #f7f7f7; /* Light gray background */
+  color: #c7254e; /* Use a distinct color for keywords */
+  padding: 2px 5px;
+  border-radius: 4px;
+  font-size: 0.95em;
+}
+
+/* --- Blockquotes / Callouts --- */
+.content-body blockquote {
+  border-left: 4px solid #007bff; /* Thick blue left border */
+  background-color: #f6faff; /* Very light blue background */
+  padding: 1em 1.5em;
+  margin: 1.5em 0;
+  font-style: italic;
+  color: #555;
+}
+
+/* --- Lists --- */
+.content-body ul {
+    margin-left: 1.5em;
+}
+.content-body li {
+    margin-bottom: 0.5em;
+}
