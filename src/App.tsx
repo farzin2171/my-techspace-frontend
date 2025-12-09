@@ -1,5 +1,8 @@
+import HomePage from './components/HomePage';
 import BlogPage from './components/BlogPage';
 import BlogPostPage from './components/BlogPostPage';
+import AboutPage from './components/AboutPage';
+import ContactPage from './components/ContactPage';
 import Header from './components/Header';
 import NewsletterForm from './components/NewsletterForm';
 import { Routes, Route } from 'react-router-dom';
@@ -11,13 +14,22 @@ function App() {
       <Header />
       <main className="flex-grow">
       <Routes>
-      {/* Route for the blog list (Home) */}
-      <Route path="/" element={<BlogPage />} />
+      {/* Route for the Home page */}
+      <Route path="/" element={<HomePage />} />
+      
+      {/* Route for the blog list */}
+      <Route path="/blog" element={<BlogPage />} />
       
       {/* Route for the individual post page */}
       {/* The `:slug` part tells React Router to capture the URL segment 
           and make it available via the useParams hook. */}
       <Route path="/post/:slug" element={<BlogPostPage />} />
+      
+      {/* Route for the About page */}
+      <Route path="/about" element={<AboutPage />} />
+      
+      {/* Route for the Contact page */}
+      <Route path="/contact" element={<ContactPage />} />
       
       {/* Optional: Add a catch-all for 404 pages */}
       <Route path="*" element={<div>404 Not Found</div>} /> 
