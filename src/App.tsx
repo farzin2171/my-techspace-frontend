@@ -3,6 +3,10 @@ import BlogPage from './components/BlogPage';
 import BlogPostPage from './components/BlogPostPage';
 import AboutPage from './components/AboutPage';
 import ContactPage from './components/ContactPage';
+import LoginPage from './components/LoginPage';
+import RegisterPage from './components/RegisterPage';
+import PrivacyPage from './components/PrivacyPage';
+import ProtectedRoute from './components/ProtectedRoute';
 import Header from './components/Header';
 import NewsletterForm from './components/NewsletterForm';
 import { Routes, Route } from 'react-router-dom';
@@ -30,6 +34,20 @@ function App() {
       
       {/* Route for the Contact page */}
       <Route path="/contact" element={<ContactPage />} />
+      
+      {/* Authentication Routes */}
+      <Route path="/login" element={<LoginPage />} />
+      <Route path="/register" element={<RegisterPage />} />
+      
+      {/* Protected Routes - Only accessible to logged-in users */}
+      <Route 
+        path="/privacy" 
+        element={
+          <ProtectedRoute>
+            <PrivacyPage />
+          </ProtectedRoute>
+        } 
+      />
       
       {/* Optional: Add a catch-all for 404 pages */}
       <Route path="*" element={<div>404 Not Found</div>} /> 
